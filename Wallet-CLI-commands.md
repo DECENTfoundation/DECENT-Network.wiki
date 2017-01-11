@@ -1,5 +1,3 @@
-# Wallet CLI commands
-
 ## set_key_label
 
 These methods are used for stealth transfers This method can be used to set the label for a public key
