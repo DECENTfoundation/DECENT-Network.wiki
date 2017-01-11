@@ -1,3 +1,5 @@
+# Wallet CLI commands
+
 ## set_key_label
 
 These methods are used for stealth transfers This method can be used to set the label for a public key
@@ -7,6 +9,7 @@ These methods are used for stealth transfers This method can be used to set the 
 **Returns:**
 
 true if the label was set, otherwise false 
+
 * * *
 
 
@@ -16,6 +19,7 @@ true if the label was set, otherwise false
                 
 
 **Returns:**
+
 
 
 * * *
@@ -36,6 +40,7 @@ Generates a new blind account for the given brain key and assigns it the given l
 **Returns:**
 
 
+
 * * *
 
 
@@ -46,6 +51,7 @@ Generates a new blind account for the given brain key and assigns it the given l
 **Returns:**
 
 the total balance of all blinded commitments that can be claimed by the given account key or label 
+
 * * *
 
 
@@ -57,6 +63,7 @@ the total balance of all blinded commitments that can be claimed by the given ac
 **Returns:**
 
 all blind accounts 
+
 * * *
 
 
@@ -68,6 +75,7 @@ all blind accounts
 **Returns:**
 
 all blind accounts for which this wallet has the private key 
+
 * * *
 
 
@@ -83,10 +91,12 @@ all blind accounts for which this wallet has the private key
 **Returns:**
 
 the public key associated with the given label 
+
 * * *
 
 
 ## info
+
 
 * * *
 
@@ -97,6 +107,7 @@ Returns info such as client version, git version of graphene/fc, version of boos
 **Returns:**
 
 compile time info and client and dependencies versions 
+
 * * *
 
 
@@ -111,6 +122,7 @@ compile time info and client and dependencies versions
 **Returns:**
 
 
+
 * * *
 
 
@@ -120,6 +132,7 @@ Returns the number of accounts registered on the blockchain
 **Returns:**
 
 the number of registered accounts 
+
 * * *
 
 
@@ -129,6 +142,7 @@ Lists all accounts controlled by this wallet. This returns a list of the full ac
 **Returns:**
 
 a list of account objects 
+
 * * *
 
 
@@ -148,6 +162,7 @@ Use the
 **Returns:**
 
 a list of accounts mapping account names to account ids 
+
 * * *
 
 
@@ -161,6 +176,7 @@ List the balances of an account. Each account can have multiple balances, one fo
 **Returns:**
 
 a list of the given account's balances 
+
 * * *
 
 
@@ -180,6 +196,7 @@ To list all assets, pass the empty string
 **Returns:**
 
 the list of asset objects, ordered by symbol 
+
 * * *
 
 
@@ -200,6 +217,7 @@ This returns a list of operation history objects, which describe activity on the
 **Returns:**
 
 a list of operation_history_objects 
+
 * * *
 
 
@@ -217,6 +235,7 @@ a list of operation_history_objects
 * **bucket**: 
 
 **Returns:**
+
 
 
 * * *
@@ -238,6 +257,7 @@ a list of operation_history_objects
 **Returns:**
 
 
+
 * * *
 
 
@@ -253,6 +273,7 @@ a list of operation_history_objects
 * **limit**: 
 
 **Returns:**
+
 
 
 * * *
@@ -272,6 +293,7 @@ a list of operation_history_objects
 **Returns:**
 
 
+
 * * *
 
 
@@ -283,6 +305,7 @@ Returns the block chain's slowly-changing settings. This object contains all of 
 the global properties 
 
 **See Also**
+
 * * *
 
 
@@ -294,6 +317,7 @@ Returns the block chain's rapidly-changing properties. The returned object conta
 the dynamic global properties 
 
 **See Also**
+
 * * *
 
 
@@ -310,6 +334,7 @@ Returns information about the given account.
 **Returns:**
 
 the public account data stored in the blockchain 
+
 * * *
 
 
@@ -323,6 +348,7 @@ Returns information about the given asset.
 **Returns:**
 
 the information about the asset stored in the block chain 
+
 * * *
 
 
@@ -336,6 +362,7 @@ Returns the BitAsset-specific data for a given asset. Market-issued assets's beh
 **Returns:**
 
 the BitAsset-specific data for this asset 
+
 * * *
 
 
@@ -349,6 +376,7 @@ Lookup the id of a named account.
 **Returns:**
 
 the id of the named account 
+
 * * *
 
 
@@ -366,6 +394,7 @@ This generic function can be used to retrieve any object from the blockchain tha
 **Returns:**
 
 the requested object 
+
 * * *
 
 
@@ -382,6 +411,7 @@ Get the WIF private key corresponding to a public key. The private key must alre
 **Returns:**
 
 
+
 * * *
 
 
@@ -389,10 +419,12 @@ Get the WIF private key corresponding to a public key. The private key must alre
 
 
 ` 
+
 * * *
 
 
 ## add_operation_to_builder_transaction
+
 * * *
 
 
@@ -408,6 +440,7 @@ Get the WIF private key corresponding to a public key. The private key must alre
 * **operation_index**: 
 
 * **new_op**: 
+
 * * *
 
 
@@ -425,6 +458,7 @@ Get the WIF private key corresponding to a public key. The private key must alre
 **Returns:**
 
 
+
 * * *
 
 
@@ -438,6 +472,7 @@ Get the WIF private key corresponding to a public key. The private key must alre
 * **handle**: 
 
 **Returns:**
+
 
 
 * * *
@@ -455,6 +490,7 @@ Get the WIF private key corresponding to a public key. The private key must alre
 * **broadcast**: 
 
 **Returns:**
+
 
 
 * * *
@@ -476,6 +512,7 @@ Get the WIF private key corresponding to a public key. The private key must alre
 * **broadcast**: 
 
 **Returns:**
+
 
 
 * * *
@@ -501,6 +538,7 @@ Get the WIF private key corresponding to a public key. The private key must alre
 **Returns:**
 
 
+
 * * *
 
 
@@ -512,6 +550,7 @@ Get the WIF private key corresponding to a public key. The private key must alre
 **Parameters:**
 
 * **handle**: 
+
 * * *
 
 
@@ -523,6 +562,7 @@ Calling
 **Returns:**
 
 true if the wallet is new 
+
 * * *
 
 
@@ -534,12 +574,14 @@ This state can be changed by calling
 **Returns:**
 
 true if the wallet is locked 
+
 * * *
 
 
 ## lock
 
 Locks the wallet immediately. 
+
 * * *
 
 
@@ -551,6 +593,7 @@ The wallet remain unlocked until the
 **Parameters:**
 
 * **password**: the password previously set with set_password() 
+
 * * *
 
 
@@ -559,6 +602,7 @@ The wallet remain unlocked until the
 Sets a new password on the wallet.
 
 The wallet must be either 'new' or 'unlocked' to execute this command. 
+
 * * *
 
 
@@ -570,6 +614,7 @@ The keys are printed in WIF format. You can import these keys into another walle
 **Returns:**
 
 a map containing the private keys, indexed by their public key 
+
 * * *
 
 
@@ -583,6 +628,7 @@ This lists each command, along with its arguments and return types. For more det
 **Returns:**
 
 a multi-line string suitable for displaying on a terminal 
+
 * * *
 
 
@@ -596,6 +642,7 @@ Returns detailed help on a single API command.
 **Returns:**
 
 a multi-line string suitable for displaying on a terminal 
+
 * * *
 
 
@@ -614,6 +661,7 @@ The current wallet is closed before the new wallet is loaded.
 **Returns:**
 
 true if the specified wallet is loaded 
+
 * * *
 
 
@@ -626,6 +674,7 @@ Saves the current wallet to the given filename.
 **Parameters:**
 
 * **wallet_filename**: the filename of the new wallet JSON file to create or overwrite. If wallet_filename is empty, save to the current filename. 
+
 * * *
 
 
@@ -635,6 +684,7 @@ Suggests a safe brain key to use for creating your account.
 **Returns:**
 
 a suggested brain_key 
+
 * * *
 
 
@@ -653,6 +703,7 @@ TODO: I don't see a broadcast_transaction() function, do we need one?
 **Returns:**
 
 the binary form of the transaction. It will not be hex encoded, this returns a raw string that may have null characters embedded in it 
+
 * * *
 
 
@@ -675,6 +726,7 @@ The private key must match either an owner key or an active key for the named ac
 true if the key was imported 
 
 **See Also**
+
 * * *
 
 
@@ -689,6 +741,7 @@ true if the key was imported
 * **password**: 
 
 **Returns:**
+
 
 
 * * *
@@ -711,6 +764,7 @@ true if the key was imported
 **Returns:**
 
 
+
 * * *
 
 
@@ -726,6 +780,7 @@ This takes a user-supplied brain key and normalizes it into the form used for ge
 **Returns:**
 
 the brain key in its normalized form 
+
 * * *
 
 
@@ -758,6 +813,7 @@ This function is used to register an account for which you do not own the privat
 the signed transaction registering the account 
 
 **See Also**
+
 * * *
 
 
@@ -787,6 +843,7 @@ the signed transaction registering the account
 **See Also**
 
 **See Also**
+
 * * *
 
 
@@ -810,12 +867,14 @@ Transfer an amount from one account to another.
 **Returns:**
 
 the signed transaction transferring funds 
+
 * * *
 
 
 ## transfer2
 
 This method works just like transfer, except it always broadcasts and returns the transaction ID along with the signed transaction. 
+
 * * *
 
 
@@ -832,6 +891,7 @@ This method is used to convert a JSON transaction to its transactin ID.
 **Returns:**
 
 
+
 * * *
 
 
@@ -846,6 +906,7 @@ This method is used to convert a JSON transaction to its transactin ID.
 **Returns:**
 
 all blind receipts to/form a particular account 
+
 * * *
 
 
@@ -860,6 +921,7 @@ Given a confirmation receipt, this method will parse it for a blinded balance an
 * **opt_from**: - if not empty and the sender is a unknown public key, then the unknown public key will be given the label opt_from 
 
 * **confirmation_receipt**: - a base58 encoded stealth confirmation 
+
 * * *
 
 
@@ -880,6 +942,7 @@ Transfers a public balance from  to one or more blinded balances using a stealth
 * **broadcast**: 
 
 **Returns:**
+
 
 
 * * *
@@ -906,6 +969,7 @@ Transfers funds from a set of blinded balances to a public account balance.
 **Returns:**
 
 
+
 * * *
 
 
@@ -928,6 +992,7 @@ Used to transfer from one set of blinded balances to another
 * **broadcast**: 
 
 **Returns:**
+
 
 
 * * *
@@ -970,6 +1035,7 @@ Market orders are matched in the order they are included in the block chain.
 **Returns:**
 
 the signed transaction selling the funds 
+
 * * *
 
 
@@ -998,6 +1064,7 @@ This API call abstracts away some of the details of the sell_asset call to be mo
 **Returns:**
 
 The signed transaction selling the funds. 
+
 * * *
 
 
@@ -1024,6 +1091,7 @@ This API call abstracts away some of the details of the sell_asset call to be mo
 * **broadcast**: true to broadcast the transaction on the network. 
 
 * **The**: signed transaction selling the funds. 
+
 * * *
 
 
@@ -1049,6 +1117,7 @@ This is the first step in shorting an asset. Call
 **Returns:**
 
 the signed transaction borrowing the asset 
+
 * * *
 
 
@@ -1067,6 +1136,7 @@ Cancel an existing order
 **Returns:**
 
 the signed transaction canceling the order 
+
 * * *
 
 
@@ -1096,6 +1166,7 @@ Right now this function is difficult to use because you must provide raw JSON da
 **Returns:**
 
 the signed transaction creating a new asset 
+
 * * *
 
 
@@ -1120,6 +1191,7 @@ Issue new shares of an asset.
 **Returns:**
 
 the signed transaction issuing the new shares 
+
 * * *
 
 
@@ -1142,6 +1214,7 @@ Update the core options on an asset. There are a number of options which all ass
 **Returns:**
 
 the signed transaction updating the asset 
+
 * * *
 
 
@@ -1166,6 +1239,7 @@ BitAssets have some options which are not relevant to other asset types. This op
 the signed transaction updating the bitasset 
 
 **See Also**
+
 * * *
 
 
@@ -1185,6 +1259,7 @@ BitAssets have price feeds selected by taking the median values of recommendatio
 **Returns:**
 
 the signed transaction updating the bitasset's feed producers 
+
 * * *
 
 
@@ -1211,6 +1286,7 @@ The feed object in this command contains three prices: a call price limit, a sho
 **Returns:**
 
 the signed transaction updating the price feed for the given asset 
+
 * * *
 
 
@@ -1237,6 +1313,7 @@ This command allows anyone to deposit the core asset into this fee pool.
 **Returns:**
 
 the signed transaction funding the fee pool 
+
 * * *
 
 
@@ -1258,6 +1335,7 @@ This command burns the user-issued asset to reduce the amount in circulation.
 **Returns:**
 
 the signed transaction burning the asset 
+
 * * *
 
 
@@ -1282,6 +1360,7 @@ When this operation is executed all balances are converted into the backing asse
 **Returns:**
 
 the signed transaction settling the named asset 
+
 * * *
 
 
@@ -1306,6 +1385,7 @@ Holders of market-issued assests may request a forced settlement for some amount
 **Returns:**
 
 the signed transaction settling the named asset 
+
 * * *
 
 
@@ -1332,6 +1412,7 @@ An asset which enforces a whitelist specifies a list of accounts to maintain its
 **Returns:**
 
 the signed transaction changing the whitelisting status 
+
 * * *
 
 
@@ -1354,6 +1435,7 @@ An account can have at most one committee_member object.
 **Returns:**
 
 the signed transaction registering a committee_member 
+
 * * *
 
 
@@ -1373,6 +1455,7 @@ Use the
 **Returns:**
 
 a list of witnesss mapping witness names to witness ids 
+
 * * *
 
 
@@ -1392,6 +1475,7 @@ Use the
 **Returns:**
 
 a list of committee_members mapping committee_member names to committee_member ids 
+
 * * *
 
 
@@ -1405,6 +1489,7 @@ Returns information about the given witness.
 **Returns:**
 
 the information about the witness stored in the block chain 
+
 * * *
 
 
@@ -1418,6 +1503,7 @@ Returns information about the given committee_member.
 **Returns:**
 
 the information about the committee_member stored in the block chain 
+
 * * *
 
 
@@ -1440,6 +1526,7 @@ An account can have at most one witness object.
 **Returns:**
 
 the signed transaction registering a witness 
+
 * * *
 
 
@@ -1458,6 +1545,7 @@ Update a witness object owned by the given account.
 * **block_signing_key**: The new block signing public key. The empty string makes it remain the same. 
 
 * **broadcast**: true if you wish to broadcast the transaction. 
+
 * * *
 
 
@@ -1470,6 +1558,7 @@ Get information about a vesting balance object.
 **Parameters:**
 
 * **account_name**: An account name, account ID, or vesting balance object ID. 
+
 * * *
 
 
@@ -1488,6 +1577,7 @@ Withdraw a vesting balance.
 * **asset_symbol**: The symbol of the asset to withdraw. 
 
 * **broadcast**: true if you wish to broadcast the transaction 
+
 * * *
 
 
@@ -1512,6 +1602,7 @@ An account can publish a list of all committee_memberes they approve of. This co
 **Returns:**
 
 the signed transaction changing your vote for the given committee_member 
+
 * * *
 
 
@@ -1536,6 +1627,7 @@ An account can publish a list of all witnesses they approve of. This command all
 **Returns:**
 
 the signed transaction changing your vote for the given witness 
+
 * * *
 
 
@@ -1562,6 +1654,7 @@ This setting can be changed at any time.
 **Returns:**
 
 the signed transaction changing your vote proxy settings 
+
 * * *
 
 
@@ -1588,6 +1681,7 @@ This setting can be changed at any time. If your account has a voting proxy set,
 **Returns:**
 
 the signed transaction changing your vote proxy settings 
+
 * * *
 
 
@@ -1605,6 +1699,7 @@ Given a fully-formed transaction that is only lacking signatures, this signs the
 **Returns:**
 
 the signed version of the transaction 
+
 * * *
 
 
@@ -1624,6 +1719,7 @@ Any operation the blockchain supports can be created using the transaction build
 **Returns:**
 
 a default-constructed operation of the given type 
+
 * * *
 
 
@@ -1648,6 +1744,7 @@ Multiple parameters can be specified if an atomic change is desired.
 **Returns:**
 
 the signed version of the transaction 
+
 * * *
 
 
@@ -1670,6 +1767,7 @@ Propose a fee change.
 **Returns:**
 
 the signed version of the transaction 
+
 * * *
 
 
@@ -1692,6 +1790,7 @@ Approve or disapprove a proposal.
 **Returns:**
 
 the signed version of the transaction 
+
 * * *
 
 
@@ -1711,6 +1810,7 @@ the signed version of the transaction
 **Returns:**
 
 
+
 * * *
 
 
@@ -1724,6 +1824,7 @@ the signed version of the transaction
 * **creator**: 
 
 * **symbol**: 
+
 * * *
 
 
@@ -1737,6 +1838,7 @@ the signed version of the transaction
 * **creator**: 
 
 * **symbol**: 
+
 * * *
 
 
@@ -1750,6 +1852,7 @@ the signed version of the transaction
 * **src_filename**: 
 
 * **count**: 
+
 * * *
 
 
@@ -1763,6 +1866,7 @@ the signed version of the transaction
 * **debug_wif_key**: 
 
 * **count**: 
+
 * * *
 
 
@@ -1774,6 +1878,7 @@ the signed version of the transaction
 **Parameters:**
 
 * **filename**: 
+
 * * *
 
 
@@ -1785,6 +1890,7 @@ the signed version of the transaction
 **Parameters:**
 
 * **update**: 
+
 * * *
 
 
@@ -1798,6 +1904,7 @@ the signed version of the transaction
 * **prefix**: 
 
 * **number_of_transactions**: 
+
 * * *
 
 
@@ -1809,6 +1916,7 @@ the signed version of the transaction
 **Parameters:**
 
 * **nodes**: 
+
 * * *
 
 
@@ -1818,6 +1926,7 @@ the signed version of the transaction
                 
 
 **Returns:**
+
 
 
 * * *
@@ -1861,6 +1970,7 @@ the signed version of the transaction
 **Returns:**
 
 
+
 * * *
 
 
@@ -1886,6 +1996,7 @@ the signed version of the transaction
 **Returns:**
 
 
+
 * * *
 
 
@@ -1905,6 +2016,7 @@ the signed version of the transaction
 * **broadcast**: 
 
 **Returns:**
+
 
 
 * * *
@@ -1930,6 +2042,7 @@ the signed version of the transaction
 **Returns:**
 
 
+
 * * *
 
 
@@ -1949,6 +2062,7 @@ the signed version of the transaction
 * **broadcast**: 
 
 **Returns:**
+
 
 
 * * *
@@ -1972,6 +2086,7 @@ the signed version of the transaction
 **Returns:**
 
 
+
 * * *
 
 
@@ -1981,6 +2096,7 @@ the signed version of the transaction
                 
 
 **Returns:**
+
 
 
 * * *
@@ -1993,6 +2109,7 @@ the signed version of the transaction
 **Returns:**
 
 The buying_objects 
+
 * * *
 
 
@@ -2007,6 +2124,7 @@ The buying_objects
 **Returns:**
 
 The buyings corresponding to the provided URI 
+
 * * *
 
 
@@ -2021,6 +2139,7 @@ The buyings corresponding to the provided URI
 **Returns:**
 
 The buyings corresponding to the provided consumer 
+
 * * *
 
 
@@ -2035,6 +2154,7 @@ The buyings corresponding to the provided consumer
 **Returns:**
 
 The buying_history_object corresponding to the provided "buying", or null if no matching object was found 
+
 * * *
 
 
@@ -2049,6 +2169,7 @@ The buying_history_object corresponding to the provided "buying", or null if no 
 **Returns:**
 
 The content corresponding to the provided URI, or null if no matching content was found 
+
 * * *
 
 
@@ -2063,6 +2184,7 @@ The content corresponding to the provided URI, or null if no matching content wa
 **Returns:**
 
 The contents corresponding to the provided author 
+
 * * *
 
 
@@ -2079,6 +2201,7 @@ The contents corresponding to the provided author
 **Returns:**
 
 The contents found 
+
 * * *
 
 
@@ -2093,6 +2216,7 @@ The contents found
 **Returns:**
 
 The contents found 
+
 * * *
 
 
@@ -2107,6 +2231,7 @@ The contents found
 **Returns:**
 
 The contents found 
+
 * * *
 
 
@@ -2121,4 +2246,5 @@ The contents found
 **Returns:**
 
 The ratings of the content 
+
 * * *
