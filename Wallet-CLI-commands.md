@@ -827,6 +827,7 @@ The private key must match either an owner key or an active key for the named ac
 true if the key was imported
 
 **See Also**
+* [dump_private_keys](#dump_private_keys)
 
 * * *
 
@@ -931,6 +932,7 @@ This function is used to register an account for which you do not own the privat
 the signed transaction registering the account
 
 **See Also**
+* [create_account_with_brain_key](#create_account_with_brain_key)
 
 * * *
 
@@ -968,6 +970,8 @@ Creates a new account and registers it on the blockchain.
 the signed transaction registering the account
 
 **See Also**
+* [suggest_brain_key](#suggest_brain_key)
+* [register_account](#register_account)
 
 * * *
 
@@ -1443,6 +1447,7 @@ BitAssets have some options which are not relevant to other asset types. This op
 the signed transaction updating the bitasset
 
 **See Also**
+* [update_asset](#update_asset)
 
 * * *
 
