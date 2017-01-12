@@ -178,10 +178,7 @@ Use the
 
 **Parameters:**
 
-* **lowerbound**: the name of the first account to return. If the named account does not exist,
-                                        the list will start at the account that comes after lowerbound
-                                        
-                                    
+* **lowerbound**: the name of the first account to return. If the named account does not exist, the list will start at the account that comes after lowerbound
 
 * **limit**: the maximum number of accounts to return (max: 1000)
 
@@ -243,7 +240,6 @@ This returns a list of operation history objects, which describe activity on the
 * **name**: the name or id of the account
 
 * **limit**: the number of entries to return (starting from the most recent) (max 100)
-                                    
 
 **Returns:**
 
@@ -675,12 +671,7 @@ The wallet remain unlocked until the
 
 **Parameters:**
 
-* **password**: the password previously set with
-                                        
-                                            set_password()
-                                            
-                                        
-                                    
+* **password**: the password previously set with set_password()
 
 * * *
 
@@ -748,10 +739,7 @@ The current wallet is closed before the new wallet is loaded.
 
 **Parameters:**
 
-* **wallet_filename**: the filename of the wallet JSON file to load. If 
-                                        wallet_filename
-                                     is empty, it reloads the existing wallet file
-                                    
+* **wallet_filename**: the filename of the wallet JSON file to load. If wallet_filename is empty, it reloads the existing wallet file
 
 **Returns:**
 
@@ -768,10 +756,7 @@ Saves the current wallet to the given filename.
 
 **Parameters:**
 
-* **wallet_filename**: the filename of the new wallet JSON file to create or overwrite. If 
-                                        wallet_filename
-                                     is empty, save to the current filename.
-                                    
+* **wallet_filename**: the filename of the new wallet JSON file to create or overwrite. If wallet_filename is empty, save to the current filename.
 
 * * *
 
@@ -903,10 +888,7 @@ This function is used to register an account for which you do not own the privat
 
 **Parameters:**
 
-* **name**: the name of the account, must be unique on the blockchain. Shorter names are
-                                        more expensive to register; the rules are still in flux, but in general names of
-                                        more than 8 characters with at least one digit will be cheap.
-                                    
+* **name**: the name of the account, must be unique on the blockchain. Shorter names are more expensive to register; the rules are still in flux, but in general names of more than 8 characters with at least one digit will be cheap.
 
 * **owner**: the owner key for the new account
 
@@ -914,16 +896,9 @@ This function is used to register an account for which you do not own the privat
 
 * **registrar_account**: the account which will pay the fee to register the user
 
-* **referrer_account**: the account who is acting as a referrer, and may receive a portion of the user's
-                                        transaction fees. This can be the same as the registrar_account if there is no
-                                        referrer.
-                                    
+* **referrer_account**: the account who is acting as a referrer, and may receive a portion of the user's transaction fees. This can be the same as the registrar_account if there is no referrer.
 
-* **referrer_percent**: the percentage (0 - 100) of the new user's transaction fees not claimed
-                                        by the blockchain that will be distributed to the referrer; the rest will be
-                                        sent to the registrar. Will be multiplied by GRAPHENE_1_PERCENT when
-                                        constructing the transaction.
-                                    
+* **referrer_percent**: the percentage (0 - 100) of the new user's transaction fees not claimed by the blockchain that will be distributed to the referrer; the rest will be sent to the registrar. Will be multiplied by GRAPHENE_1_PERCENT when constructing the transaction.
 
 * **broadcast**: true to broadcast the transaction on the network
 
@@ -951,17 +926,11 @@ Creates a new account and registers it on the blockchain.
 
 * **brain_key**: the brain key used for generating the account's private keys
 
-* **account_name**: the name of the account, must be unique on the blockchain. Shorter names are
-                                        more expensive to register; the rules are still in flux, but in general names of
-                                        more than 8 characters with at least one digit will be cheap.
-                                    
+* **account_name**: the name of the account, must be unique on the blockchain. Shorter names are more expensive to register; the rules are still in flux, but in general names of more than 8 characters with at least one digit will be cheap.
 
 * **registrar_account**: the account which will pay the fee to register the user
 
-* **referrer_account**: the account who is acting as a referrer, and may receive a portion of the user's
-                                        transaction fees. This can be the same as the registrar_account if there is no
-                                        referrer.
-                                    
+* **referrer_account**: the account who is acting as a referrer, and may receive a portion of the user's transaction fees. This can be the same as the registrar_account if there is no referrer.
 
 * **broadcast**: true to broadcast the transaction on the network
 
@@ -986,18 +955,11 @@ Transfer an amount from one account to another.
 
 * **to**: the name or id of the account receiving the funds
 
-* **amount**: the amount to send (in nominal units
-                                        
-                                        to send half of a BTS, specify 0.5)
-                                    
+* **amount**: the amount to send (in nominal units to send half of a BTS, specify 0.5)
 
 * **asset_symbol**: the symbol or id of the asset to send
 
-* **memo**: a memo to attach to the transaction. The memo will be encrypted in the
-                                        transaction and readable for the receiver. There is no length limit other than
-                                        the limit imposed by maximum transaction size, but transaction increase with
-                                        transaction size
-                                    
+* **memo**: a memo to attach to the transaction. The memo will be encrypted in the transaction and readable for the receiver. There is no length limit other than the limit imposed by maximum transaction size, but transaction increase with transaction size
 
 * **broadcast**: true to broadcast the transaction on the network
 
@@ -1060,9 +1022,7 @@ Given a confirmation receipt, this method will parse it for a blinded balance an
 
 **Parameters:**
 
-* **opt_from**: - if not empty and the sender is a unknown public key, then the unknown public
-                                        key will be given the label opt_from
-                                    
+* **opt_from**: - if not empty and the sender is a unknown public key, then the unknown public key will be given the label opt_from
 
 * **confirmation_receipt**: - a base58 encoded stealth confirmation
 
@@ -1170,29 +1130,19 @@ Market orders are matched in the order they are included in the block chain.
 
 **Parameters:**
 
-* **seller_account**: the account providing the asset being sold, and which will receive the
-                                        proceeds of the sale.
-                                    
+* **seller_account**: the account providing the asset being sold, and which will receive the proceeds of the sale.
 
 * **amount_to_sell**: the amount of the asset being sold to sell (in nominal units)
 
 * **symbol_to_sell**: the name or id of the asset to sell
 
-* **min_to_receive**: the minimum amount you are willing to receive in return for selling the entire
-                                        amount_to_sell
-                                    
+* **min_to_receive**: the minimum amount you are willing to receive in return for selling the entire amount_to_sell
 
 * **symbol_to_receive**: the name or id of the asset you wish to receive
 
-* **timeout_sec**: if the order does not fill immediately, this is the length of time the order
-                                        will remain on the order books before it is cancelled and the un-spent funds are
-                                        returned to the seller's account
-                                    
+* **timeout_sec**: if the order does not fill immediately, this is the length of time the order will remain on the order books before it is cancelled and the un-spent funds are returned to the seller's account
 
-* **fill_or_kill**: if true, the order will only be included in the blockchain if it is filled
-                                        immediately; if false, an open order will be left on the books to fill any
-                                        amount that cannot be filled immediately.
-                                    
+* **fill_or_kill**: if true, the order will only be included in the blockchain if it is filled immediately; if false, an open order will be left on the books to fill any amount that cannot be filled immediately.
 
 * **broadcast**: true to broadcast the transaction on the network
 
@@ -1217,9 +1167,7 @@ This API call abstracts away some of the details of the sell_asset call to be mo
 
 **Parameters:**
 
-* **seller_account**: the account providing the asset being sold, and which will receive the
-                                        processed of the sale.
-                                    
+* **seller_account**: the account providing the asset being sold, and which will receive the processed of the sale.
 
 * **base**: The name or id of the asset to sell.
 
@@ -1281,17 +1229,11 @@ This is the first step in shorting an asset. Call
 
 * **borrower_name**: the name or id of the account associated with the transaction.
 
-* **amount_to_borrow**: the amount of the asset being borrowed. Make this value negative to pay back
-                                        debt.
-                                    
+* **amount_to_borrow**: the amount of the asset being borrowed. Make this value negative to pay back debt.
 
 * **asset_symbol**: the symbol or id of the asset being borrowed.
 
-* **amount_of_collateral**: the amount of the backing asset to add to your collateral position. Make this
-                                        negative to claim back some of your collateral. The backing asset is defined in
-                                        the bitasset_options for the asset being
-                                        borrowed.
-                                    
+* **amount_of_collateral**: the amount of the backing asset to add to your collateral position. Make this negative to claim back some of your collateral. The backing asset is defined in the bitasset_options for the asset being borrowed.
 
 * **broadcast**: true to broadcast the transaction on the network
 
@@ -1335,27 +1277,15 @@ Right now this function is difficult to use because you must provide raw JSON da
 
 **Parameters:**
 
-* **issuer**: the name or id of the account who will pay the fee and become the issuer of
-                                        the new asset. This can be updated later
-                                    
+* **issuer**: the name or id of the account who will pay the fee and become the issuer of the new asset. This can be updated later
 
 * **symbol**: the ticker symbol of the new asset
 
-* **precision**: the number of digits of precision to the right of the decimal point, must be
-                                        less than or equal to 12
-                                    
+* **precision**: the number of digits of precision to the right of the decimal point, must be less than or equal to 12
 
-* **common**: asset options required for all new assets. Note that core_exchange_rate
-                                        technically needs to store the asset ID of this new asset. Since this ID is not
-                                        known at the time this operation is created, create this price as though the new
-                                        asset has instance ID 1, and the chain will overwrite it with the new asset's
-                                        ID.
-                                    
+* **common**: asset options required for all new assets. Note that core_exchange_rate technically needs to store the asset ID of this new asset. Since this ID is not known at the time this operation is created, create this price as though the new asset has instance ID 1, and the chain will overwrite it with the new asset's ID.
 
-* **bitasset_opts**: options specific to BitAssets. This may be null unless the 
-                                        market_issued
-                                     flag is set in common.flags
-                                    
+* **bitasset_opts**: options specific to BitAssets. This may be null unless the market_issued flag is set in common.flags
 
 * **broadcast**: true to broadcast the transaction on the network
 
@@ -1404,13 +1334,9 @@ Update the core options on an asset. There are a number of options which all ass
 
 * **symbol**: the name or id of the asset to update
 
-* **new_issuer**: if changing the asset's issuer, the name or id of the new issuer. null if
-                                        you wish to remain the issuer of the asset
-                                    
+* **new_issuer**: if changing the asset's issuer, the name or id of the new issuer. null if you wish to remain the issuer of the asset
 
-* **new_options**: the new asset_options object, which will entirely replace the existing
-                                        options.
-                                    
+* **new_options**: the new asset_options object, which will entirely replace the existing options.
 
 * **broadcast**: true to broadcast the transaction on the network
 
@@ -1434,11 +1360,8 @@ BitAssets have some options which are not relevant to other asset types. This op
 **Parameters:**
 
 * **symbol**: the name or id of the asset to update, which must be a market-issued asset
-                                    
 
-* **new_options**: the new bitasset_options object, which will entirely replace the existing
-                                        options.
-                                    
+* **new_options**: the new bitasset_options object, which will entirely replace the existing options.
 
 * **broadcast**: true to broadcast the transaction on the network
 
@@ -1464,9 +1387,7 @@ BitAssets have price feeds selected by taking the median values of recommendatio
 
 * **symbol**: the name or id of the asset to update
 
-* **new_feed_producers**: a list of account names or ids which are authorized to produce feeds for the
-                                        asset. this list will completely replace the existing list
-                                    
+* **new_feed_producers**: a list of account names or ids which are authorized to produce feeds for the asset. this list will completely replace the existing list
 
 * **broadcast**: true to broadcast the transaction on the network
 
@@ -1680,9 +1601,7 @@ An account can have at most one committee_member object.
 
 * **owner_account**: the name or id of the account which is creating the committee_member
 
-* **url**: a URL to include in the committee_member record in the blockchain. Clients may
-                                        display this when showing a list of committee_members. May be blank.
-                                    
+* **url**: a URL to include in the committee_member record in the blockchain. Clients may display this when showing a list of committee_members. May be blank.
 
 * **broadcast**: true to broadcast the transaction on the network
 
@@ -1705,10 +1624,7 @@ Use the
 
 **Parameters:**
 
-* **lowerbound**: the name of the first witness to return. If the named witness does not exist,
-                                        the list will start at the witness that comes after lowerbound
-                                        
-                                    
+* **lowerbound**: the name of the first witness to return. If the named witness does not exist, the list will start at the witness that comes after lowerbound
 
 * **limit**: the maximum number of witnesss to return (max: 1000)
 
@@ -1731,10 +1647,7 @@ Use the
 
 **Parameters:**
 
-* **lowerbound**: the name of the first committee_member to return. If the named
-                                        committee_member does not exist, the list will start at the committee_member
-                                        that comes after lowerbound
-                                    
+* **lowerbound**: the name of the first committee_member to return. If the named committee_member does not exist, the list will start at the committee_member that comes after lowerbound
 
 * **limit**: the maximum number of committee_members to return (max: 1000)
 
@@ -1767,9 +1680,7 @@ Returns information about the given committee_member.
 
 **Parameters:**
 
-* **owner_account**: the name or id of the committee_member account owner, or the id of the
-                                        committee_member
-                                    
+* **owner_account**: the name or id of the committee_member account owner, or the id of the committee_member
 
 **Returns:**
 
@@ -1790,9 +1701,7 @@ An account can have at most one witness object.
 
 * **owner_account**: the name or id of the account which is creating the witness
 
-* **url**: a URL to include in the witness record in the blockchain. Clients may display
-                                        this when showing a list of witnesses. May be blank.
-                                    
+* **url**: a URL to include in the witness record in the blockchain. Clients may display this when showing a list of witnesses. May be blank.
 
 * **broadcast**: true to broadcast the transaction on the network
 
@@ -1811,14 +1720,11 @@ Update a witness object owned by the given account.
 
 **Parameters:**
 
-* **witness**: The name of the witness's owner account. Also accepts the ID of the owner
-                                        account or the ID of the witness.
-                                    
+* **witness**: The name of the witness's owner account. Also accepts the ID of the owner account or the ID of the witness.
 
 * **url**: Same as for create_witness. The empty string makes it remain the same.
 
 * **block_signing_key**: The new block signing public key. The empty string makes it remain the same.
-                                    
 
 * **broadcast**: true if you wish to broadcast the transaction.
 
@@ -1846,9 +1752,7 @@ Withdraw a vesting balance.
 
 **Parameters:**
 
-* **witness_name**: The account name of the witness, also accepts account ID or vesting balance ID
-                                        type.
-                                    
+* **witness_name**: The account name of the witness, also accepts account ID or vesting balance ID type.
 
 * **amount**: The amount to withdraw.
 
@@ -1877,9 +1781,7 @@ An account can publish a list of all committee_memberes they approve of. This co
 
 * **committee_member**: the name or id of the committee_member' owner account
 
-* **approve**: true if you wish to vote in favor of that committee_member, false to remove
-                                        your vote in favor of that committee_member
-                                    
+* **approve**: true if you wish to vote in favor of that committee_member, false to remove your vote in favor of that committee_member
 
 * **broadcast**: true if you wish to broadcast the transaction
 
@@ -1907,9 +1809,7 @@ An account can publish a list of all witnesses they approve of. This command all
 
 * **witness**: the name or id of the witness' owner account
 
-* **approve**: true if you wish to vote in favor of that witness, false to remove your vote
-                                        in favor of that witness
-                                    
+* **approve**: true if you wish to vote in favor of that witness, false to remove your vote in favor of that witness
 
 * **broadcast**: true if you wish to broadcast the transaction
 
@@ -1941,9 +1841,7 @@ This setting can be changed at any time.
 
 * **account_to_modify**: the name or id of the account to update
 
-* **voting_account**: the name or id of an account authorized to vote account_to_modify's
-                                        shares, or null to vote your own shares
-                                    
+* **voting_account**: the name or id of an account authorized to vote account_to_modify's shares, or null to vote your own shares
 
 * **broadcast**: true if you wish to broadcast the transaction
 
@@ -2025,10 +1923,7 @@ Any operation the blockchain supports can be created using the transaction build
 
 **Parameters:**
 
-* **operation_type**: the type of operation to return, must be one of the operations defined in 
-                                        graphene/chain/operations.hpp
-                                     (e.g., "global_parameters_update_operation")
-                                    
+* **operation_type**: the type of operation to return, must be one of the operations defined in graphene/chain/operations.hpp (e.g., "global_parameters_update_operation")
 
 **Returns:**
 
@@ -2050,11 +1945,8 @@ Multiple parameters can be specified if an atomic change is desired.
 * **proposing_account**: The account paying the fee to propose the tx
 
 * **expiration_time**: Timestamp specifying when the proposal will either take effect or expire.
-                                    
 
-* **changed_values**: The values to change; all other chain parameters are filled in with default
-                                        values
-                                    
+* **changed_values**: The values to change; all other chain parameters are filled in with default values
 
 * **broadcast**: true if you wish to broadcast the transaction
 
@@ -2076,12 +1968,8 @@ Propose a fee change.
 * **proposing_account**: The account paying the fee to propose the tx
 
 * **expiration_time**: Timestamp specifying when the proposal will either take effect or expire.
-                                    
 
-* **changed_values**: Map of operation type to new fee. Operations may be specified by name or ID.
-                                        The "scale" key changes the scale. All other operations will maintain
-                                        current values.
-                                    
+* **changed_values**: Map of operation type to new fee. Operations may be specified by name or ID. The "scale" key changes the scale. All other operations will maintain current values.
 
 * **broadcast**: true if you wish to broadcast the transaction
 
@@ -2104,9 +1992,7 @@ Approve or disapprove a proposal.
 
 * **proposal_id**: The proposal to modify.
 
-* **delta**: Members contain approvals to create or remove. In JSON you can leave empty
-                                        members undefined.
-                                    
+* **delta**: Members contain approvals to create or remove. In JSON you can leave empty members undefined.
 
 * **broadcast**: true if you wish to broadcast the transaction
 
