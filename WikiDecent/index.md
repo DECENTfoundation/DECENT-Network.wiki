@@ -1,9 +1,8 @@
 # DECENT's knowledge base
 
+## Welcome to the Wiki Kickoff
 
- ## Welcome to the Wiki Kickoff
-
- ### Vortex of characters
+### Vortex of characters
 
  **Greetings fellow DECENT-ers!!!**
 
@@ -20,18 +19,18 @@
  * Who is behind it?
  * How do you contribute?
 
- I have spent some time looking for answers and have come to understand most
+ "I have spent some time looking for answers and have come to understand most
  of the core concepts in and around the DECENT ecosystem. I have compiled all
  that and saved it here to serve as a knowledge base that will kick it all off.
  And, this is only the beginning! Just as DECENT relies on the community, so
  too does this wiki. Feel free to join and contribute to extend the wiki as
- new information comes to the light.
+ new information comes to the light."
+                                                    
+\- Marian, DECENT advisor
 
- -Marian, DECENT advisor
+## Quick look into DECENT
 
- ## Quick look into DECENT
-
- ### The new way of publishing
+### The new way of publishing
 
  Our intention is to revolutionize digital distribution across the Internet.
 
@@ -59,7 +58,7 @@
 
  Let's continue!
 
- ## Get to Know DECENT
+## Get to Know DECENT
 
  360 degrees insight
 

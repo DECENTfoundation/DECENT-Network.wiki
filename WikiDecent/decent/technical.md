@@ -1,6 +1,6 @@
 # Technical
 
- ## The Blockchain Era
+## The Blockchain Era
 
  **The advent of the Bitcoin, invented and presented in 2009 by Satoshi Nakamoto
  was a disruptive change in the way people looked at finance.**
@@ -37,7 +37,7 @@
  Blockchain technologies enable banks’ assets to be exchanged without third
  party validation.
 
- ## Historical Approach
+## Historical Approach
 
  **The problem of manipulation and censorship stems from historical paradigms.**
 
@@ -93,9 +93,9 @@
  non-manipulable, secure, trusted, efficient and cost-effective digital content
  distribution was needed.
 
- Does it sound familiar? ;) *cough*DE*cough*CENT.
+ Does it sound familiar? ;) \*cough\*DE\*cough\*CENT.
 
- ## DECENT: Characteristic and Advantages
+## DECENT: Characteristic and Advantages
 
  As there was no known comprehensive solution to the above mentioned problems,
  DECENT boldly came up with the idea of an open platform aiming at solving at
@@ -117,7 +117,7 @@
 
  The main characteristics of DECENT can be further explored below:
 
- ### Independent
+### Independent
 
  DECENT is owned directly by its users and will never be affiliated with any
  economic, media or political party. It is a piece of software that you can run.
@@ -128,7 +128,7 @@
  or simply not update it. Its extent of its power lies with and is dependent on
  its users.
 
- ### Borderless
+### Borderless
 
  DECENT aim is to eliminate all political and geographical barriers in the
  publishing sector, so people around the world will have the same opportunity to
@@ -138,13 +138,13 @@
  impossible for any organization or government to block it, or manipulate it in
  anyway.
 
- ### Stable
+### Stable
 
  DECENT is fully decentralized and is not dependent on any single server thanks
  to its blockchain. With no single point of failure access to the information is
  boundless.
 
- ### Fair
+### Fair
 
  On DECENT Network every author starts at the same level. They work to build a
  good reputation through the quality, reliability and engagement of the content
@@ -152,7 +152,7 @@
  content is worth purchasing. The bottom line is – the better the content, the
  higher the chance for authors to gain exposure and profit.
 
- ### Profitable
+### Profitable
 
  Consumers buy content directly from their chosen authors. There are no cuts
  taken by DECENT and never will be.
@@ -163,29 +163,29 @@
  Without hidden fees or revenue sharing with middlemen or any third parties like
  media houses or digital storefronts.
 
- ### Spam free
+### Spam free
 
  The cost to publish mechanism makes extensive publishing of non revenue
  generating content very expensive for spammers, while keeping the resources
  available for legitimate authors.
 
- ### Secure & Anonymous
+### Secure & Anonymous
 
  Authors can publish the content anonymously. If the authors do not wish it, no
  one can reveal their identity. Similarly, all the content shared through DECENT
  is fully encrypted and available to the people. Further efforts such as VPNs or
  proxies can further protect user anonymity.
 
- ### Recommendations-enabled
+### Recommendations-enabled
 
  Thanks to DECENT Recommendations authors and their creations can receive
  ratings and feedback from verified content purchasers. This feedback is
  embedded in the blockchain so that authors can build a good reputation over
  time.
 
- ## DECENT Technical Description
+## DECENT Technical Description
 
- ### Technical pointers
+### Technical pointers
 
  DECENT is a stand-alone Type I Decentralized Application (Dapp). Core network
  components are written in pure C++ using state-of-the-art libraries with
@@ -262,9 +262,9 @@
  The above mentioned design is backed by heavy cryptography, in order to deliver
  a high level of security and anonymity.
 
- ## Consensus algorithm (DPoS)
+## Consensus algorithm (DPoS)
 
- ### Proposal
+### Proposal
 
  DECENT Network uses a Delegated Proof of Stake (DPOS) mechanism in order to
  achieve the consensus of various nodes in the network. Delegated Proof of Stake
@@ -288,14 +288,14 @@
  tokens to mine or process transactions, in order to confirm your commitment and
  good-will.
 
- ### Differences by example
+### Differences by example
 
  `the_truth` = Agreed data structure (Block) containing valid future state of
  the transactions
 
  `rand` = 8 byte random number
 
- #### Proof of Work:
+#### Proof of Work:
 
  I'll race you to find the hash value of `the_truth+rand` that is less than the
  agreed difficulty level, prize for the winner.
@@ -303,7 +303,7 @@
  When someone wins, I'll check I agree then calculate a new version of
  `the_truth` and start a new race.
 
- #### Proof of Stake:
+#### Proof of Stake:
 
  I'll bet you that `the_truth` will be the agreed future block
 

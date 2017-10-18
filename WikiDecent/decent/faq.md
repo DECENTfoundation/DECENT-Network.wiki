@@ -1,7 +1,7 @@
 # FAQ
 
 
- ## General FAQ
+## General FAQ
 
  **Q: Is DECENT some kinda fancy acronym or something?**
 
@@ -97,7 +97,7 @@
  **A:** Delegated Proof-of-Stake (DPoS) with 2 MB block size and 5 seconds
  block time interval.
 
- ## Mining FAQ
+## Mining FAQ
 
  **Q: How does difficulty change over time? What is the formula to calculate it?**
 
@@ -132,6 +132,7 @@
  **Q: How many blocks are generated per day?**
 
  **A:**
+
   * Number of blocks per minute = 12
   * Number of blocks per hour = 720
   * Number of blocks per day = 17,280
@@ -146,7 +147,7 @@
 
  **A:** The number of miners is voted on daily basis by the community.
 
- ## Account/Wallet FAQ
+## Account/Wallet FAQ
 
  **Q: How do you get started? Do you need an account? Is it anonymous? Recoverable?**
 
@@ -155,7 +156,7 @@
   * Yes, you need an account. Please, create your account for free by visiting
     web-based wallet decentgo.com and follow the sign-in wizard.
   * Yes, It could be anonymous
-    (partially using pseudonyms and further through VPN, proxy, etc.)
+    (partially using pseudonyms and further through VPN, proxy, etc.).
   * Yes, your account is recoverable.
 
  **Q: How does account management work? Do you need to pay for account creation?**
@@ -169,9 +170,9 @@
 
  **A:** Indeed, you do. Your username serves as your community identification.
 
- ## Consensus FAQ
+## Consensus FAQ
 
- **Q: How do you fight centralization problems:**
+ **Q: How do you fight with the following centralization problems:**
 
  * **Double spend?**
  * **Majority owns votes?**
@@ -185,7 +186,7 @@
  **A:** By implementing voting and by taking miners stake into consideration.
  See details on the Wiki's security page.
 
- **Q: How is network secured against forked/shadow chains?**
+ **Q: How is the network secured against forked/shadow chains?**
 
  **A:** By validating new blocks with selected miners. No other fork will live
  as multiple pre-chosen miners needs to validate the new block. See details
@@ -218,7 +219,7 @@
  a majority (2/3) of nodes confirms it, i.e transaction became irreversible.
  Whereas, whole blockchain is immutable.
 
- ## Seeders FAQ
+## Seeders FAQ
 
  **Q: What is the seeder's role?**
 

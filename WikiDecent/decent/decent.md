@@ -1,6 +1,6 @@
 # DECENT
 
- ## The DECENT Revolution
+## The DECENT Revolution
 
  True innovations are rare, especially in the media world. Revolutions that
  upset the system, are even rarer still. DECENT is just that, a revolution,
@@ -30,10 +30,10 @@
  to DECENT Network and enjoy the harvested fruits of your innovative imagination.
  Not sure how to get started? Check out the HowTo.
 
- ## DECENT In Depth
+## DECENT In Depth
 
 
- ### General information
+### General information
 
  So, DECENT is a next-generation platform for digital authors and content consumers.
  It is blockchain-based, decentralized and open source. An easy to use solution
@@ -64,10 +64,10 @@
 
  Putting this together lead us to the roles operating within the core network:
 
- * User level: (content-based)
+ * User level (content-based):
     * Author: content maker, writer, music producer, media creator
     * Content Consumer: reader, listener, viewer, subscriber
- * Network level: (token-based)
+ * Network level (token-based):
     * Seeding node: backend storage provider
     * Mining node: validators, consensus handler
     * Access node: access gateways, handles peering and connection brokers
@@ -94,7 +94,7 @@
  an advertised reward in DCTs. To top it all off, seeders are selected by publishers
  based on quality of their services. So this relation is purely market-backed.
 
- ### Publishing
+### Publishing
 
  Publishing is the process of uploading new content and making it available
  on DECENT network. The process details are as follows:
@@ -124,7 +124,7 @@
  * Seeder nodes will download the content and issue the proof-of-retrievability
    transaction to confirm that content has been successfully published.
 
- ### Consuming (buying)
+### Consuming (buying)
 
  Buying is the process used for a content consumer that has decided to purchase
  content that has been published on DECENT Network. It represents a contract.
@@ -149,7 +149,7 @@
    by different rating and classification engines and used to generate independent
    recommendations for other content consumers.
 
- ### Seeding
+### Seeding
 
  Seeding is the intermediating storage handler for publishers and consumers and
  is purely market-driven:
@@ -165,7 +165,7 @@
  * The author's client application consumes encrypted content by providing
    the owners keys.
 
- ### Mining
+### Mining
 
  DECENT Network has implemented a Delegated Proof-of-Stake Consensus
  (DPOS) mechanism with 2 MB block size and 5 seconds block time interval.
@@ -196,10 +196,11 @@
  The usage of DPOS mechanism enables DECENT to scale according to the network’s
  needs and lets users to keep control over those who validate and record transactions.
 
- ### Intermediate concluding remarks
+### Intermediate concluding remarks
 
  DECENT Network really can provide a cutting edge, affordable, and forward­-thinking
  solution for media publishing and consumption. Illustration of the holistic
  view of DECENT network:
 
  ![DECENT app diagram](DECENT-app-diagram.jpg)
+ 

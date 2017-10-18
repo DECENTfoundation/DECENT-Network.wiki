@@ -1,6 +1,6 @@
 # Security of DPoS
 
- ## Preliminary Analysis of DPoS Algorithm
+## Preliminary Analysis of DPoS Algorithm
 
  The goal of this article is to assess the algorithm of Delegated-Proof-of-Stake
  consensus from various point of views.
@@ -16,7 +16,7 @@
  valid according to such a deterministic machine logic and the supported logic
  must be open source in nature.
 
- ## DPoS Backgrounds
+## DPoS Backgrounds
 
  The DPoS algorithm comprises two parts:
 
@@ -42,14 +42,14 @@
  builds on top of to the strictly longest chain and he will filter out shorter
  forks. Let's study similar scenarios in more detail.
 
- ## Normal operation
+## Normal operation
 
  Under normal circumstances, miners are scheduled to produce a new block every
  5 seconds. Given an assumption that no one misses their turn, this will
  produce the longest possible chain. By network of miners, it is seen invalid
  to produce a new block at any other dedicated time slot.
  
- ## Double Spend Attack
+## Double Spend Attack
 
  When circumstances change, a double spend can occur in case of denying of the
  previous transaction that has been already included in blockchain. By other
@@ -59,3 +59,4 @@
  immediately detects an loss of communication. In such a case, the scheduled
  miner has missed his opportunity, hence multiple substituting miners has to
  confirm this transaction what imposes some delay.
+ 
