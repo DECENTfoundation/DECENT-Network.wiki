@@ -2,7 +2,7 @@
 
 ## account_creator
 
-This tool is being used to create accounts for decentgo.com project.
+This tool is being used to create accounts for [decentgo.com](https://www.decentgo.com) project.
 
 ## account_generator
 

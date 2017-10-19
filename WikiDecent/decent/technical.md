@@ -135,7 +135,7 @@
  express themselves freely. Thanks to its P2P nature, firewalls are ineffective.
  Since the content isn't distributed from a singular source (computer) but from
  many sources (computers) at the same time. Therefore it is practically
- impossible for any organization or government to block it, or manipulate it in
+ impossible for any organization or government to block it or manipulate it in
  anyway.
 
 ### Stable

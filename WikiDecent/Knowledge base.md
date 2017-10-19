@@ -51,7 +51,7 @@
  can be published on DECENT Network. It could be songs, books, articles, videos,
  source code, or anything really and in almost any format.
 
- There is a Frequently Asked Questions section that will provide first-hand
+ There is a [Frequently Asked Questions](../decent/faq.md) section that will provide first-hand
  answers to the most common queries. This Wiki will also offer behind the scene
  insights as well as tutorials, essential guides and technical details. If you
  want to learn about DECENT, this is the place to do it.
@@ -62,7 +62,7 @@
 
  360 degrees insight
 
- FAQ (Frequently Asked Questions)
+ [FAQ (Frequently Asked Questions)](../decent/faq.md)
 
  DECENT
 
@@ -96,7 +96,7 @@
 
  Difficulty
 
- How to
+ [How to](../decent/howto.md)
 
  Create Account
 
@@ -131,11 +131,11 @@
 
  (MINING) Witnessing blocks for DECENT Network
 
- Security
+ [Security](../decent/security.md)
 
  Preliminary Analysis of DPoS Algorithm
 
- Services
+ [Services](../decent/services.md)
 
  Forum
 

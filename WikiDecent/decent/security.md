@@ -2,7 +2,7 @@
 
 ## Preliminary Analysis of DPoS Algorithm
 
- The goal of this article is to assess the algorithm of Delegated-Proof-of-Stake
+ The goal of the article is to assess the algorithm of Delegated-Proof-of-Stake
  consensus from various point of views.
 
  Consensus in real-world interactions are quite common. It could be stated that

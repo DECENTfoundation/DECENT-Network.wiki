@@ -28,7 +28,7 @@
 
 ### Via CLI
 
- The CLI wallet interface for DECENT network, also offers the possibility of
+ The CLI wallet interface for DECENT network also offers the possibility of
  creating user account independently of the centralized DECENT GO service.
  But it has a catch, it is only possible to be created by knowing someone who
  is already an existing user and is able to pay the fee for creation of the
@@ -56,7 +56,7 @@
 #### Parameters
 
  * *name:* the name of the account, must be unique on the blockchain.
-   Shorter names are more expensive to register; the rules are still in flux,
+   Shorter names are more expensive to register. The rules are still in flux,
    but in general names of more than 8 characters with at least one digit will
    be cheap.
  * *owner:* the owner key for the new account.
@@ -78,7 +78,7 @@
 
  * *brain_key:* the brain key used for generating the account’s private keys.
  * *account_name:* the name of the account, must be unique on the blockchain.
-   Shorter names are more expensive to register; the rules are still in flux,
+   Shorter names are more expensive to register. The rules are still in flux,
    but in general names of more than 8 characters with at least one digit will
    be cheap.
  * *registrar_account:* the account which will pay the fee to register the user.
@@ -317,7 +317,7 @@
 ```
 
  (Ubuntu 14.04 LTS and 14.10 only; and only boost part for Ubuntu 16.04 LTS case).
- Note, that the default versions of GCC, CMake and Boost installed in
+ Note that the default versions of GCC, CMake and Boost installed in
  Ubuntu 14.04 LTS or 14.10 are too old and not supported. In order to install
  and use the supported ones, in addition to the common commands above, execute
  the following commands in the console (in the same shell session, where
@@ -378,9 +378,8 @@
 
 ### Installing prerequisites in macOS
 
- * Install Xcode and Command Line Tools as described in
-   http://railsapps.github.io/xcode-command-line-tools.html
- * Install Homebrew, see http://brew.sh
+ * Install Xcode and Command Line Tools as described in[http://railsapps.github.io/xcode-command-line-tools.html](http://railsapps.github.io/xcode-command-line-tools.html).
+ * Install Homebrew, see [http://brew.sh](http://brew.sh).
 
  Then, execute in the console:
 
@@ -412,7 +411,7 @@
  $ cmake --build . --target install
 ```
 
- Note that, in case of "Unix Makefiles" CMake generator, the last two commands
+ Note that in case of "Unix Makefiles" CMake generator, the last two commands
  are equivalent to:
 
 ```
@@ -515,15 +514,19 @@
 
  1. Generarate El-Gamal keys using `cli_wallet` command
     (first one is private, second one is public)
+
  2. `generate_el_gamal_keys`
+
  3. Add parameters to the `witness_node`
- 4. 
-```
-   –seeder [account-id] –seeder-private-key [private_wif_key] –content-private-key [el_gamal_private_key] –packages-path [path] –seeding-price [price] –free-space [free-space]
-```
- 5. where `[account-id]` is one of your accounts, `[private_wif_key]`
+
+ 4. Parameters:
+        
+        –seeder [account-id] –seeder-private-key [private_wif_key] –content-private-key [el_gamal_private_key] –packages-path [path] –seeding-price [price] –free-space [free-space]
+
+
+ 5. Be aware that `[account-id]` is one of your accounts, `[private_wif_key]`
     corresponding active key, `[el_gamal_private_key]` is the generated
-    El-Gamal key, `[path]` is a filesystem location with at least [space]
+    El-Gamal key, `[path]` is a filesystem location with at least `[space]`
     Megabytes available, and `[price]` is publishing price per MB per day,
     in satoshis.
 
@@ -634,7 +637,7 @@
   2. Secure your server: No root login, no password login, install UFW, and
      fail2ban and such.
   3. Manually install the DECENTD node software as instructed
-     here: https://github.com/DECENTfoundation/DECENT-Network.
+     here: [https://github.com/DECENTfoundation/DECENT-Network](https://github.com/DECENTfoundation/DECENT-Network).
  
 #### 2. Perform all `cli_wallet` actions (need help? use the function gethelp FUNCTIONNAME):
 
@@ -669,8 +672,7 @@
       on [Slack](https://decent-slack.herokuapp.com/).
 
  **This is a community powered Guide much of the contents come from one of our**
- **top miner-wits roelandp, a witness for several graphene chains and you can**
- **learn more about this member here: https://roelandp.nl/decent**.
+ **top miner-wits roelandp, a miner for several graphene chains and you can**
+ **learn more about this member [here](https://roelandp.nl/decent)**.
 
- **And the original post can be found here:**
- **https://gist.github.com/roelandp/29fa1f7953703d1f56007ea24041797f**.
+ **And the original post can be found [here](https://gist.github.com/roelandp/29fa1f7953703d1f56007ea24041797f)**.

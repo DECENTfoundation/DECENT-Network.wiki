@@ -22,7 +22,7 @@
 
 ## Build cmake
 
- Do this step only for the first time as consecutive times `cmake` will be there
+ Do this step only for the first time. In case of consecutive times `cmake` will be there
  already.
  
 ```
@@ -33,7 +33,7 @@
 
 ## Have cmake bin part of PATH environment
 
- In case doing this consecutive times, there is a need to do the following
+ In case of doing this consecutive times, there is a need to do the following
  step only.
  
 ```
@@ -43,7 +43,7 @@
 
 ## Build Boost
 
- Do this step only for the first time as consecutive times boost will be
+ Do this step only for the first time. In case of consecutive times boost will be
  there already.
  
 ```
@@ -53,7 +53,7 @@
 
 ## Have boost root environment variable
 
- In case doing this consecutive times, there is a need to do
+ In case of doing this consecutive times, there is a need to do
  the following step only.
  
 ```

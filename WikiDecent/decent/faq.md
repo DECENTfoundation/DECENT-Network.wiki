@@ -65,7 +65,7 @@
 
  **Q: How is DECENT core network anonymized?**
 
- **A:** Users can perform interactions under pseudonyms. To cover the “last mile”,
+ **A:** Users can perform interactions under pseudonyms. To cover the “last mile”
  you should use other anonymization techniques (e.g. VPN, TOR, Proxy)
 
  **Q: What information is stored in the blockchain database?**
@@ -89,7 +89,7 @@
 
  **Q: How do you fight censorship?**
 
- **A:** Firstly by immutability of blockchain. Secondly, by decentralization,
+ **A:** Firstly, by immutability of blockchain. Secondly, by decentralization,
  encryption and voting. All over-seen by the community.
 
  **Q: What consensus mechanism is implemented within DECENT Network?**
@@ -154,14 +154,14 @@
  **A:**
 
   * Yes, you need an account. Please, create your account for free by visiting
-    web-based wallet decentgo.com and follow the sign-in wizard.
+    web-based wallet [decentgo.com](https://www.decentgo.com) and follow the sign-in wizard.
   * Yes, It could be anonymous
     (partially using pseudonyms and further through VPN, proxy, etc.).
   * Yes, your account is recoverable.
 
  **Q: How does account management work? Do you need to pay for account creation?**
 
- **A:** If you use decentgo.com, you will not need to pay for account creation.
+ **A:** If you use [decentgo.com](https://www.decentgo.com), you will not need to pay for account creation.
  If you use CLI wallet, you will need an existing user to pay for you to start
  your account.
 
@@ -179,35 +179,34 @@
  * **Majority owns tokens?**
  * **Majority owns mining power?**
 
- **A:** By consensus design. See details on the Wiki's security page.
+ **A:** By consensus design. See details on the [Wiki's security page](security.md).
 
  **Q: How do you solve the "nothing at risk" problem?**
 
  **A:** By implementing voting and by taking miners stake into consideration.
- See details on the Wiki's security page.
+ See details on the [Wiki's security page](security.md).
 
  **Q: How is the network secured against forked/shadow chains?**
 
- **A:** By validating new blocks with selected miners. No other fork will live
+ **A:** By validating new blocks with selected miners. No other forks will live
  as multiple pre-chosen miners needs to validate the new block. See details
- on the Wiki's security page.
+ on the [Wiki's security page](security.md).
 
  **Q: How is the truthfulness of miners/seeders verified?**
 
- **A:** Through voting and rating of community. Dedicated miners/seeders present
+ **A:** Through voting and rating of the community. Dedicated miners/seeders present
  themselves and their intent to be honorable on the forum.
 
  **Q: What kind of consensus stability is provided in case that Atlantic rat**
  **cuts the cable that connects Europe and America?**
 
- **A:** Is this a worst case scenario, cable munching amphibious rodents?
- When reconnected, the longer blockchain will survive. See details in Wiki's
- security page.
+ **A:** Is in the worst case scenario, cable munching amphibious rodents?
+ When reconnected, the longer blockchain will survive. See details in the [Wiki's security page](security.md).
 
  **Q: How do you become a miner/seeder? Do you need a special account, promotion,**
  **permission or equipment? Do you need votes?**
 
- **A:** See Wiki's How to.
+ **A:** See [Wiki's How to](howto.md).
 
  **Q: How does DECENT Network compare to forks from the graphene framework?**
 
@@ -215,7 +214,7 @@
 
  **Q: What is a block's confirmation time?**
 
- **A:** Depends on number of active (selected) miners. Block verified when
+ **A:** Depends on the number of active (selected) miners. Block verified when
  a majority (2/3) of nodes confirms it, i.e transaction became irreversible.
  Whereas, whole blockchain is immutable.
 

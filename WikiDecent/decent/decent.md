@@ -28,7 +28,7 @@
 
  So join the revolution. Become a seeder, mine for DCT or upload your creations
  to DECENT Network and enjoy the harvested fruits of your innovative imagination.
- Not sure how to get started? Check out the HowTo.
+ Not sure how to get started? Check out the [HowTo](howto.md).
 
 ## DECENT In Depth
 
@@ -39,15 +39,15 @@
  It is blockchain-based, decentralized and open source. An easy to use solution
  to the problem of how to more fairly and directly reward content creators.
 
- Content creators can offer, distribute, and tokenize their creations within
+ Content creators can offer, distribute and tokenize their creations within
  a custom built, crypto-token powered system that currently features the following:
 
  * a custom independent Blockchain,
- * a simple API
- * high IOps performance
- * a community driven consensus mechanism
- * cloud storage
- * an easy to use GUI application
+ * a simple API,
+ * high IOps performance,
+ * a community driven consensus mechanism,
+ * cloud storage,
+ * an easy to use GUI application.
  
  Notably, DECENT's blockchain is a publicly distributed ledger of all the transactions
  that have or will occur, back to the genesis block (first use of DECENT protocol).
@@ -58,7 +58,7 @@
  first there are content-based transactions and second you have token-based transactions.
 
  Splitting transactions into the two equal types allows us to optimize space usage
- in blockchain database as well as to efficiently handle client vs core
+ in blockchain database as well as to efficiently handle client vs. core
  network interactions. This solution overcomes additionally required pointers,
  variables and conditions, thus mitigating sparsity in the blockchain DB.
 
@@ -71,33 +71,33 @@
     * Seeding node: backend storage provider
     * Mining node: validators, consensus handler
     * Access node: access gateways, handles peering and connection brokers
-    * Witnessing node: API interfacing node with core network, holds local blockchain replica
+    * Witnessing node: API interfacing node with core network, holds local blockchain replica.
 
- It is important to note: Authors produce content and upload it to the core network
- in two ways simultaneously: in the form of metadata, embedded in the blockchain
- and in the form of payload that is encrypted and stored in distributed and
+ It is important to note that authors produce content and upload it to the core network
+ in two ways simultaneously. The first way represents upload in the form of metadata, embedded in the blockchain
+ and on the other hand, in the form of payload, which is encrypted and stored in distributed and
  decentralized storage. Access nodes serve as an initial gateway to the core network
  and will broker direct and indirect peering. Miner nodes and Seeder nodes are
  the key element roles for keeping core network healthy, i.e. up and running.
  The incentive for their time and resources are DCT digital tokens, similar to
  BTC sent to Bitcoin miners. Further details are provided in the separate story.
 
- Consequently, DECENT operations follows the schematic:
+ Consequently, DECENT operations follow the schematic:
 
  ![DECENT flow diagram](DECENT-flow-diagram.jpg)
 
  Looking at the schematic: Authors, during the publishing process, encrypt their
- work with strong encryption (AES), and store it in the data distribution layer.
- The decryption key is stored in a safely within the blockchain so only authorized
+ work with strong encryption (AES) and store it in the data distribution layer.
+ The decryption key is stored in a safely within the blockchain, so only authorized
  consumers can access to it. The encrypted content is stored via seeder nodes,
  willing to trade their space contribution and network bandwidth for
  an advertised reward in DCTs. To top it all off, seeders are selected by publishers
- based on quality of their services. So this relation is purely market-backed.
+ based on the quality of their services. So this relation is purely market-backed.
 
 ### Publishing
 
  Publishing is the process of uploading new content and making it available
- on DECENT network. The process details are as follows:
+ on DECENT Network. The process details are as follows:
 
  * An author creates content in the form of a computer file(s) and sets up
    the product offering including price, duration, preview description, etc.
@@ -129,7 +129,7 @@
  Buying is the process used for a content consumer that has decided to purchase
  content that has been published on DECENT Network. It represents a contract.
  Starting with a promise to deliver keys and finishing with token transfer from
- the consumer to the author. The contract is valid only if, the consumer is able
+ the consumer to the author. The contract is valid only if the consumer is able
  to decrypt content delivered by seeder nodes. The main procedure follows these steps:
 
  * The client application of content consumer generates the request-to-buy
@@ -141,8 +141,8 @@
    content consumer’s public key.
  * The seeder nodes will generate delivery transaction containing consumer’s key
    and proof-of-delivery.
- * The consumer's client then sends the reserved tokens to the author,
-   the decryption key is then reconstructed via key particles and the content
+ * The consumer's client then sends the reserved tokens to the author.
+  The decryption key is then reconstructed via key particles and the content
    is decrypted and readable by the consumer.
  * Finally, the content consumer can rate the content by submitting a rating
    transaction into the Blockchain. These transactions can be further collected
@@ -154,10 +154,9 @@
  Seeding is the intermediating storage handler for publishers and consumers and
  is purely market-driven:
 
- * The author's client application pushes encrypted content in to provided
+ * The author's client application pushes encrypted content into provided
    storage of seeding nodes.
- * The seeding node is tested, in predefined intervals, for proof-of-retrievability
-   and proof-of-delivery for providing promised storage.
+ * The seeding node is tested in predefined intervals for proof-of-retrievability, proof-of-delivery and for providing promised storage.
  * The seeding nodes receive every 24 hours adequate compensation in tokens for
    their hosting service.
  * The seeding nodes respond to the request-to-buy transaction and they prepare
@@ -178,18 +177,18 @@
     publishing fee for providing content (proof-of-retrievability).
  3. Oversight for token transactions to the publishers based on the delivered keys
     (proof-of-delivery).
- 4. As reward for a service, miners keep some tokens distributed by network,
+ 4. As reward for a service, miners keep some tokens distributed by the network,
     for themselves.
 
- Mining serve to establish the decentralized nature of the network and receive
+ Mining serves to establish the decentralized nature of the network and receive
  DCT rewards for doing so. Responsible for transaction verification, timestamping
  and generating blocks, mining provides the infrastructure for transactions
  across the network.
 
  Unlike proof-of-work based mining algorithms that require hashing power, with DECENT,
  miners are voted by the community proportionately to their stake (amount of DCT held)
- regardless of their computing capacity. Each 24 hours, the allocated reward pool
- is distributed among the selected miners. There is no difficulty increase within
+ regardless of their computing capacity. The allocated reward pool
+ is distributed among the selected miners every 24 hours. There is no difficulty increase within
  the system as the parameters do not change over the time. DPOS can be described
  as a more real-time system as the block has to be generated within 5 seconds.
 
@@ -198,9 +197,9 @@
 
 ### Intermediate concluding remarks
 
- DECENT Network really can provide a cutting edge, affordable, and forward­-thinking
+ DECENT Network really can provide a cutting edge, affordable and forward­-thinking
  solution for media publishing and consumption. Illustration of the holistic
- view of DECENT network:
+ view of DECENT Network:
 
  ![DECENT app diagram](DECENT-app-diagram.jpg)
  
