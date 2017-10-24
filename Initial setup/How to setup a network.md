@@ -33,7 +33,13 @@
 
  4. Add miner ids, in the section `"ID of miner controlled by this node"`.
     Add 11 entries:
-    `miner-id = "1.4.1" miner-id = "1.4.2" ... miner-id = "1.4.10" miner-id = "1.4.11"`.
+
+        miner-id = "1.4.1"
+        miner-id = "1.4.2"
+        ...
+        miner-id = "1.4.10" 
+        miner-id = "1.4.11"
+
 
  5. Set `enable-stale-production = true`.
 
