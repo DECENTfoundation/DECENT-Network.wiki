@@ -3,7 +3,7 @@
  Most of the information actually can be decoded from travis build
  configuration file which is intended for Ubuntu 14 travis servers.
  
- [https://github.com/DECENTfoundation/DECENT-Network/blob/master/.travis.yml.](https://github.com/DECENTfoundation/DECENT-Network/blob/master/.travis.yml.)
+ [https://github.com/DECENTfoundation/DECENT-Network/blob/master/.travis.yml.](https://github.com/DECENTfoundation/DECENT-Network/blob/master/.travis.yml)
  
  Below is the manual for Debian server.
 

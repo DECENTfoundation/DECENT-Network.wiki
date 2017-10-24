@@ -378,7 +378,7 @@
 
 ### Installing prerequisites in macOS
 
- * Install Xcode and Command Line Tools as described in[http://railsapps.github.io/xcode-command-line-tools.html](http://railsapps.github.io/xcode-command-line-tools.html).
+ * Install Xcode and Command Line Tools as described in [http://railsapps.github.io/xcode-command-line-tools.html](http://railsapps.github.io/xcode-command-line-tools.html).
  * Install Homebrew, see [http://brew.sh](http://brew.sh).
 
  Then, execute in the console:
