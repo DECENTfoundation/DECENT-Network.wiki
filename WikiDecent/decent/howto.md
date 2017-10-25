@@ -15,7 +15,8 @@
 
  By signing in, the following options are available:
 
- 1. Generate and save your recovery phrase.
+ 1. Generate and save your recovery phrase (you will need to do this in order to get the key pair used
+    in other steps below).
  2. Save your password hint.
  3. Skip and do it later.
  
