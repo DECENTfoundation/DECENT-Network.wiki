@@ -5,8 +5,11 @@ Each content has to be delivered in standard package. There are two package form
 The package consist of one root directory, which contains two files and one sub directory:
 
 `<packagename>` - the root directory
+
 ` \- content.zip.aes` - the encrypted package content
+
 ` \- content.cus` - custody signatures
+
 ` \- Samples` - directory that can contain free samples of the content. This directory is optional
 
 `content.zip.aes`
