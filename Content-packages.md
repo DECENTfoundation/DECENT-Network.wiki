@@ -4,12 +4,9 @@ Each content has to be delivered in standard package. There are two package form
 
 The package consist of one root directory, which contains two files and one sub directory:
 
-`<packagename>` - the root directory
-
-` \- content.zip.aes` - the encrypted package content
-
-` \- content.cus` - custody signatures
-
+`<packagename>` - the root directory  
+` \- content.zip.aes` - the encrypted package content  
+` \- content.cus` - custody signatures  
 ` \- Samples` - directory that can contain free samples of the content. This directory is optional
 
 `content.zip.aes`
@@ -29,15 +26,15 @@ This information, if downloaded, can be displayed by the wallet in the detailed 
 
 
 
-# Package name
+### Package name
 Package name is the RIPEMD160 hash of the content.zip.aes file. 
 
 ## Option 2 - online media delivery
 This format is optimized for online delivery, on trusted seed nodes, therefore custody signatures file is not included.
 The package consist one root directory, which contains two files and one sub directory:
 
-`<packagename>` - the root directory
-` \- content.<track#>.<suffix>.aes` files - the encrypted package content
+`<packagename>` - the root directory  
+` \- content.<track#>.<suffix>.aes` files - the encrypted package content  
 ` \- Samples` - directory that can contain free samples of the content. This directory is optional
 
 `content.<track#>.<suffix>.aes`
