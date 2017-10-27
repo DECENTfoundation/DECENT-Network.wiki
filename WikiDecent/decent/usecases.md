@@ -8,7 +8,7 @@ Publishing is a process when the new content is stored in the network and
 information about it is spread among the community. The detailed process is
 as follows:
 
-1. The author creates content in the form of computer files. These files are structured into a package (for package format, refer to <TODO>. Metadata, such as description and price, shall be created as well.
+1. The author creates content in the form of computer files. These files are structured into a package (for package format, refer to <TODO>, option 2). Metadata, such as description and price, shall be created as well.
 
 2. The author then selects two integers `n` and `m` such that `n≥m>2`. `n` represent total number of seeders that will seed the content, and `m` represents number of seeders that needs to cooperate to deliver the content to the user. 
 
