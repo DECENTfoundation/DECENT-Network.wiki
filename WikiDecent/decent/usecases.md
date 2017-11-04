@@ -10,7 +10,7 @@ as follows:
 
 1. The author creates content in the form of computer files. These files are structured into a package (for package format, refer to <TODO>, option 2). Metadata, such as description and price, shall be created as well.
 
-2. The author then selects two integers `n` and `m` such that `n≥m>2`. `n` represent total number of seeders that will seed the content, and `m` represents number of seeders that needs to cooperate to deliver the content to the user. 
+2. The author then selects two integers `n` and `m` such that `n≥m>2`, where `n` represents total number of seeders that will seed the content, and `m` represents number of seeders that needs to cooperate to deliver the content to the user. 
 
 3. Author’s application selects distribution protocol - currently ipfs is the only supported protocol, but more are in roadmap - and uploads the distribution package.
 
