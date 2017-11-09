@@ -1,0 +1,24 @@
+site_name: DECENT Network
+docs_dir: ./DECENT-Network.wiki
+markdown_extensions:
+    - toc:
+        permalink: True
+        separator: "_"
+theme: readthedocs
+
+pages:
+- Home: 'index.md'
+- Initial setup:
+  - 'Build and setup of decent node': 'Initial setup/Build and setup decent node for decentgo web site on Debian server.md'
+
+- Wiki:
+  - 'About DECENT': 'WikiDecent/decent/decent.md'
+  - 'FAQ': 'WikiDecent/decent/faq.md'
+  - 'How To': 'WikiDecent/decent/howto.md'
+  - 'How to setup test network': 'WikiDecent/decent/How to setup a Testnet.md'
+  - 'Knowledge base': 'WikiDecent/Knowledge base.md'
+  - 'Security': 'WikiDecent/decent/security.md'
+  - 'Services': 'WikiDecent/decent/services.md'
+  - 'Tech info': 'WikiDecent/decent/technical.md'
+  - 'Use Cases': 'WikiDecent/decent/usecases.md'
+
